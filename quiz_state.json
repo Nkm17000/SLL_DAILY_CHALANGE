@@ -1,5 +1,5 @@
 {
-  "challenge_no": 22,
+  "challenge_no": 23,
   "questions": [
     {
       "challenge_no": 1,
@@ -616,20 +616,48 @@
       "question": "Choose the sentence in which the word \"prerequisite\" is used correctly.",
       "fingerprint": "bd830a8e8892b90aab18c667d17645a48dd3f927d28314a67fa653e9ee149777",
       "source_url": "https://www.merriam-webster.com/dictionary/prerequisite"
+    },
+    {
+      "challenge_no": 23,
+      "subject": "MATH",
+      "question": "The product of two consecutive odd integers is 255. What is the larger integer?",
+      "fingerprint": "82e23688393d87e9feee43058c5c2f949dbcb5bc786d3e28756091c41fa297fd",
+      "source_url": "https://www.mathsisfun.com/algebra/factoring-quadratics.html"
+    },
+    {
+      "challenge_no": 23,
+      "subject": "GKGS",
+      "question": "In which year did ISRO successfully launch the GSLV Mk III‑D1, the first mission to use a cryogenic upper stage engine?",
+      "fingerprint": "7ed28e1d9535e594545de36afa5ff521035cb0323a6f4b679fcc76a38eeb8f62",
+      "source_url": "https://www.isro.gov.in/mission-briefs/gslv-mk-iii-d1"
+    },
+    {
+      "challenge_no": 23,
+      "subject": "REASONING",
+      "question": "In a code each letter is shifted three positions forward in the alphabet and then the resulting string is reversed. Using this rule, what is the code for the word \"SMART\"?",
+      "fingerprint": "6a601586a57d6e2a5b9bdcbfa8706f8add0d6b1168dfeedbca2bb9b288244170",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 23,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the idiom \"hit the nail on the head\" is used correctly.",
+      "fingerprint": "ee16b237e17db8f1819d81fd57ec7bd30b506f2d3019ca3491503df24a8ea365",
+      "source_url": "https://www.dictionary.com/e/idioms/hit-the-nail-on-the-head/"
     }
   ],
   "last_quiz": {
-    "challenge_no": 22,
+    "challenge_no": 23,
     "subject": "ENGLISH",
-    "question": "Choose the sentence in which the word \"prerequisite\" is used correctly.",
+    "question": "Select the sentence in which the idiom \"hit the nail on the head\" is used correctly.",
     "options": {
-      "A": "A good understanding of algebra is a prerequisite for learning calculus.",
-      "B": "Having a prerequisite of basic computer skills, she enrolled in the programming course.",
-      "C": "The prerequisite were clearly mentioned in the brochure.",
-      "D": "He considered the exam as a prerequisite for his future."
+      "A": "When she said the project would fail due to lack of planning, she really hit the nail on the head.",
+      "B": "He tried to hit the nail on the head, but missed the board entirely.",
+      "C": "They hit the nail on the head during the construction of the house.",
+      "D": "She hit the nail on the head by painting the wall blue."
     },
     "correct_option": "A",
-    "explanation": "\"Prerequisite\" means a required prior condition; option A correctly uses it to indicate a necessary prior knowledge.",
-    "source_url": "https://www.merriam-webster.com/dictionary/prerequisite"
+    "explanation": "The idiom means to describe something exactly right; option A uses it to indicate an accurate observation.",
+    "source_url": "https://www.dictionary.com/e/idioms/hit-the-nail-on-the-head/"
   }
 }
