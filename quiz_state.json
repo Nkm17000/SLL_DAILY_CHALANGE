@@ -1,5 +1,5 @@
 {
-  "challenge_no": 23,
+  "challenge_no": 24,
   "questions": [
     {
       "challenge_no": 1,
@@ -644,20 +644,48 @@
       "question": "Select the sentence in which the idiom \"hit the nail on the head\" is used correctly.",
       "fingerprint": "ee16b237e17db8f1819d81fd57ec7bd30b506f2d3019ca3491503df24a8ea365",
       "source_url": "https://www.dictionary.com/e/idioms/hit-the-nail-on-the-head/"
+    },
+    {
+      "challenge_no": 24,
+      "subject": "MATH",
+      "question": "The product of two consecutive even integers is 224. What is the larger integer?",
+      "fingerprint": "0c3e77aaffb04a0bbbac986a9c7c6bc2c1ef979e432d61c40f2bea6d25b5b763",
+      "source_url": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics"
+    },
+    {
+      "challenge_no": 24,
+      "subject": "GKGS",
+      "question": "According to the 2021 Census of India, which state has the highest sex ratio (females per 1000 males)?",
+      "fingerprint": "060a51fe4de7bd6314701bfb2e7399dfb4369f305969da70e8d27a9e55a59295",
+      "source_url": "https://censusindia.gov.in/vital_statistics/SexRatio.html"
+    },
+    {
+      "challenge_no": 24,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted three positions forward in the alphabet (A→D, Z→C) and then the resulting string is reversed. Using this rule, how is the word \"QUIZ\" coded?",
+      "fingerprint": "8cd26541d07f6a00e3ea4c1b2cb9fab4db706425839151750eac690d9ad19a39",
+      "source_url": "https://en.wikipedia.org/wiki/Caesar_cipher"
+    },
+    {
+      "challenge_no": 24,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the idiom \"spill the beans\" is used correctly.",
+      "fingerprint": "8dbb7ed952ead878e7d274309bad607894cf99cfae682ba8d2316a33a9074c4a",
+      "source_url": "https://www.merriam-webster.com/dictionary/spill%20the%20beans"
     }
   ],
   "last_quiz": {
-    "challenge_no": 23,
+    "challenge_no": 24,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the idiom \"hit the nail on the head\" is used correctly.",
+    "question": "Select the sentence in which the idiom \"spill the beans\" is used correctly.",
     "options": {
-      "A": "When she said the project would fail due to lack of planning, she really hit the nail on the head.",
-      "B": "He tried to hit the nail on the head, but missed the board entirely.",
-      "C": "They hit the nail on the head during the construction of the house.",
-      "D": "She hit the nail on the head by painting the wall blue."
+      "A": "She accidentally spilled the beans about the surprise party.",
+      "B": "He spilled the beans on the kitchen counter while cooking.",
+      "C": "The farmer spilled the beans into the silo.",
+      "D": "They decided to spill the beans after the meeting."
     },
     "correct_option": "A",
-    "explanation": "The idiom means to describe something exactly right; option A uses it to indicate an accurate observation.",
-    "source_url": "https://www.dictionary.com/e/idioms/hit-the-nail-on-the-head/"
+    "explanation": "\"Spill the beans\" means to reveal a secret; option A uses it in that sense.",
+    "source_url": "https://www.merriam-webster.com/dictionary/spill%20the%20beans"
   }
 }
