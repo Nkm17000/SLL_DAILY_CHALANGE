@@ -1,5 +1,5 @@
 {
-  "challenge_no": 24,
+  "challenge_no": 25,
   "questions": [
     {
       "challenge_no": 1,
@@ -672,20 +672,48 @@
       "question": "Select the sentence in which the idiom \"spill the beans\" is used correctly.",
       "fingerprint": "8dbb7ed952ead878e7d274309bad607894cf99cfae682ba8d2316a33a9074c4a",
       "source_url": "https://www.merriam-webster.com/dictionary/spill%20the%20beans"
+    },
+    {
+      "challenge_no": 25,
+      "subject": "MATH",
+      "question": "A tank can be filled by Pipe X in 10 h and emptied by Pipe Y in 15 h. After Pipe X works alone for 4 h, both pipes are opened together. How many additional hours are required to fill the tank?",
+      "fingerprint": "29bb20f928a256b5762d3cab10b0e718e8a85dda30d6e57f93e29cccda3521c5",
+      "source_url": "https://www.khanacademy.org/math/cc-fifth-grade-math/cc-5th-ratios-prop/cc-5th-work/v/work-rate-word-problems"
+    },
+    {
+      "challenge_no": 25,
+      "subject": "GKGS",
+      "question": "The headquarters of the National Disaster Management Authority (NDMA) is located in which city?",
+      "fingerprint": "8a223a6f486acd6cc5087c2ac5d55e08f15493bae5072a02cd27bc5d8885aa2d",
+      "source_url": "https://ndma.gov.in/about-ndma"
+    },
+    {
+      "challenge_no": 25,
+      "subject": "REASONING",
+      "question": "What is the next number in the series: 5, 9, 14, 20, ?",
+      "fingerprint": "7793e6cad46c87b56f400bff10010c224ecea046366b947b66913f8b883b1df4",
+      "source_url": "https://www.indiabix.com/aptitude/number-series/"
+    },
+    {
+      "challenge_no": 25,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the pronoun “whom” is used correctly.",
+      "fingerprint": "2b65d5f50cc03c6393097dd5e6b8789048dc6b683211548e89a66dd70c064ee4",
+      "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/whom"
     }
   ],
   "last_quiz": {
-    "challenge_no": 24,
+    "challenge_no": 25,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the idiom \"spill the beans\" is used correctly.",
+    "question": "Select the sentence in which the pronoun “whom” is used correctly.",
     "options": {
-      "A": "She accidentally spilled the beans about the surprise party.",
-      "B": "He spilled the beans on the kitchen counter while cooking.",
-      "C": "The farmer spilled the beans into the silo.",
-      "D": "They decided to spill the beans after the meeting."
+      "A": "Whom is the manager speaking to?",
+      "B": "Whom did you see at the conference?",
+      "C": "Whom are you going to invite?",
+      "D": "Whom can solve this problem?"
     },
-    "correct_option": "A",
-    "explanation": "\"Spill the beans\" means to reveal a secret; option A uses it in that sense.",
-    "source_url": "https://www.merriam-webster.com/dictionary/spill%20the%20beans"
+    "correct_option": "B",
+    "explanation": "“Whom” is the object of the verb “did you see”. Options A, C and D misuse it as a subject.",
+    "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/whom"
   }
 }
