@@ -1,5 +1,5 @@
 {
-  "challenge_no": 25,
+  "challenge_no": 26,
   "questions": [
     {
       "challenge_no": 1,
@@ -700,20 +700,48 @@
       "question": "Select the sentence in which the pronoun “whom” is used correctly.",
       "fingerprint": "2b65d5f50cc03c6393097dd5e6b8789048dc6b683211548e89a66dd70c064ee4",
       "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/whom"
+    },
+    {
+      "challenge_no": 26,
+      "subject": "MATH",
+      "question": "A can complete a work in 12 days, B in 15 days and C in 20 days. A works for 4 days and leaves, then B works for the next 5 days and leaves. C finishes the remaining work alone. How many days does C take to complete it?",
+      "fingerprint": "bac3baaf2f331d9382d07aad273b2a12c6ff5733ad09568ba8b0e9223cf2370b",
+      "source_url": "https://ncert.nic.in/textbook.php?leph1=0-12"
+    },
+    {
+      "challenge_no": 26,
+      "subject": "GKGS",
+      "question": "Which city topped the Swachh Survekshan 2023 ranking for overall cleanliness in India?",
+      "fingerprint": "f886849a93e9891c5ed873d9e859b0670df3f033433c6b672758f14c06c421d7",
+      "source_url": "https://swachhbharat.mygov.in/swachh-survekshan-2023/"
+    },
+    {
+      "challenge_no": 26,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted two positions forward in the alphabet (A→C, Z→B) and then the resulting string is reversed. Using this rule, how is the word \"CODE\" coded?",
+      "fingerprint": "f0db304665985dd1691745dc8d39e031b7db75ed214aee4fbee65e49e7785143",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 26,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the verb agrees correctly with the collective noun subject.",
+      "fingerprint": "ef3450799e0ca09ed7406b864b73cf370807883133fceeb603554c1570beef34",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/collective-nouns"
     }
   ],
   "last_quiz": {
-    "challenge_no": 25,
+    "challenge_no": 26,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the pronoun “whom” is used correctly.",
+    "question": "Select the sentence in which the verb agrees correctly with the collective noun subject.",
     "options": {
-      "A": "Whom is the manager speaking to?",
-      "B": "Whom did you see at the conference?",
-      "C": "Whom are you going to invite?",
-      "D": "Whom can solve this problem?"
+      "A": "The committee of teachers are planning the workshop.",
+      "B": "The committee of teachers is planning the workshop.",
+      "C": "The committee of teachers were planning the workshop.",
+      "D": "The committee of teachers have planned the workshop."
     },
     "correct_option": "B",
-    "explanation": "“Whom” is the object of the verb “did you see”. Options A, C and D misuse it as a subject.",
-    "source_url": "https://www.oxfordlearnersdictionaries.com/definition/english/whom"
+    "explanation": "Collective nouns such as \"committee\" are treated as singular when the group acts as a unit, so the singular verb \"is\" is correct.",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/collective-nouns"
   }
 }
