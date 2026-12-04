@@ -1,5 +1,5 @@
 {
-  "challenge_no": 26,
+  "challenge_no": 27,
   "questions": [
     {
       "challenge_no": 1,
@@ -728,20 +728,48 @@
       "question": "Select the sentence in which the verb agrees correctly with the collective noun subject.",
       "fingerprint": "ef3450799e0ca09ed7406b864b73cf370807883133fceeb603554c1570beef34",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/collective-nouns"
+    },
+    {
+      "challenge_no": 27,
+      "subject": "MATH",
+      "question": "A car travels 180 km at a uniform speed. If its speed had been 15 km/h more, the travel time would have been 2 hours less. What was the original speed (km/h)?",
+      "fingerprint": "6c3c3ff57118ac45207157d4b291eb56a8102a07fb8f2712ff4dbe871483fa69",
+      "source_url": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics"
+    },
+    {
+      "challenge_no": 27,
+      "subject": "GKGS",
+      "question": "Which Indian city is the headquarters of the National Institute of Ocean Technology (NIOT)?",
+      "fingerprint": "cec404f7643fd7ef3a539c1c6967e543dbda938ceaf7f60e871e31acfed9c6ac",
+      "source_url": "https://www.niot.res.in/about-us"
+    },
+    {
+      "challenge_no": 27,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted two positions forward in the alphabet (A→C, Z→B) and then the resulting string is reversed. Using this rule, how is the word \"MIND\" coded?",
+      "fingerprint": "093310856742c2c761eb3b7bcee55ec7ecee971f5114384ab198d37aa2d889ce",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 27,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the participial phrase is used correctly.",
+      "fingerprint": "49739a72d16452f7b6c9ea2077ec093fe170ceeaabdb747acf9ee26aad3fdd2d",
+      "source_url": "https://www.grammarly.com/blog/participial-phrases/"
     }
   ],
   "last_quiz": {
-    "challenge_no": 26,
+    "challenge_no": 27,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the verb agrees correctly with the collective noun subject.",
+    "question": "Select the sentence in which the participial phrase is used correctly.",
     "options": {
-      "A": "The committee of teachers are planning the workshop.",
-      "B": "The committee of teachers is planning the workshop.",
-      "C": "The committee of teachers were planning the workshop.",
-      "D": "The committee of teachers have planned the workshop."
+      "A": "Running quickly, the finish line was crossed by the athlete.",
+      "B": "Running quickly, the athlete crossed the finish line.",
+      "C": "The athlete, running quickly crossed the finish line.",
+      "D": "The athlete crossed the finish line running quickly."
     },
     "correct_option": "B",
-    "explanation": "Collective nouns such as \"committee\" are treated as singular when the group acts as a unit, so the singular verb \"is\" is correct.",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/collective-nouns"
+    "explanation": "Option B correctly attaches the participial phrase \"Running quickly\" to the subject \"the athlete\"; other options contain dangling or misplaced modifiers.",
+    "source_url": "https://www.grammarly.com/blog/participial-phrases/"
   }
 }
