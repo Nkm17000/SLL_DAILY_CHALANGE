@@ -1,5 +1,5 @@
 {
-  "challenge_no": 27,
+  "challenge_no": 28,
   "questions": [
     {
       "challenge_no": 1,
@@ -756,20 +756,48 @@
       "question": "Select the sentence in which the participial phrase is used correctly.",
       "fingerprint": "49739a72d16452f7b6c9ea2077ec093fe170ceeaabdb747acf9ee26aad3fdd2d",
       "source_url": "https://www.grammarly.com/blog/participial-phrases/"
+    },
+    {
+      "challenge_no": 28,
+      "subject": "MATH",
+      "question": "In how many different 5‑digit numbers formed using each of the digits 1,2,3,4,5 exactly once is the number divisible by 6?",
+      "fingerprint": "9f3592fd795cda4c507024acbffa1b7104275bef36c5f53cf7d0f933978dffe7",
+      "source_url": "https://www.mathsisfun.com/numbers/divisibility-rules.html"
+    },
+    {
+      "challenge_no": 28,
+      "subject": "GKGS",
+      "question": "In FY 2022‑23, which Indian state contributed the largest share to the country's Services Gross Value Added (GVA)?",
+      "fingerprint": "eb0b559a868311467b7f1a929bb3dcb3dc3f74f402193fd60f90a94e7a0bfb6b",
+      "source_url": "https://mospi.gov.in/publications/economic-survey/"
+    },
+    {
+      "challenge_no": 28,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted three positions forward in the alphabet (A→D, Z→C) and then the resulting string is reversed. Using this rule, the word \"STAGE\" is coded as:",
+      "fingerprint": "88bb1be459e3fa48b29103bf0f15d8e27e1fa97ef5cc69d2dcf8f623772f6291",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 28,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the comparative form of the adjective \"bad\" is used correctly.",
+      "fingerprint": "385da31a86a8984be5c718e69e56a9128efaa1ee147c06ebf13acd5352e68e39",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/comparatives"
     }
   ],
   "last_quiz": {
-    "challenge_no": 27,
+    "challenge_no": 28,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the participial phrase is used correctly.",
+    "question": "Select the sentence in which the comparative form of the adjective \"bad\" is used correctly.",
     "options": {
-      "A": "Running quickly, the finish line was crossed by the athlete.",
-      "B": "Running quickly, the athlete crossed the finish line.",
-      "C": "The athlete, running quickly crossed the finish line.",
-      "D": "The athlete crossed the finish line running quickly."
+      "A": "This is the badder movie I've ever seen.",
+      "B": "She performed worse than anyone else in the competition.",
+      "C": "He is more bad than his brother.",
+      "D": "The situation is the worst it could be."
     },
     "correct_option": "B",
-    "explanation": "Option B correctly attaches the participial phrase \"Running quickly\" to the subject \"the athlete\"; other options contain dangling or misplaced modifiers.",
-    "source_url": "https://www.grammarly.com/blog/participial-phrases/"
+    "explanation": "The comparative of \"bad\" is \"worse\"; option B uses it correctly. Option A misuses \"badder\", C uses the incorrect construction \"more bad\", and D uses the superlative \"worst\", not the comparative.",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/comparatives"
   }
 }
