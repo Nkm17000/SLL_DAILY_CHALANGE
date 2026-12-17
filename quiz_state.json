@@ -1,5 +1,5 @@
 {
-  "challenge_no": 28,
+  "challenge_no": 29,
   "questions": [
     {
       "challenge_no": 1,
@@ -784,20 +784,48 @@
       "question": "Select the sentence in which the comparative form of the adjective \"bad\" is used correctly.",
       "fingerprint": "385da31a86a8984be5c718e69e56a9128efaa1ee147c06ebf13acd5352e68e39",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/comparatives"
+    },
+    {
+      "challenge_no": 29,
+      "subject": "MATH",
+      "question": "A tank can be filled by Pipe X in 10 hours and emptied by Pipe Y in 15 hours. After Pipe X works alone for 3 hours, both pipes are opened together. How many additional hours will be required to fill the tank?",
+      "fingerprint": "168546f67e1313a0ac6a7af95146e790e442fe4af22ff58e7b221fd834996fbb",
+      "source_url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop/cc-6th-work-word-problems/v/work-rate-problems"
+    },
+    {
+      "challenge_no": 29,
+      "subject": "GKGS",
+      "question": "As of 2023, which Indian state has the highest number of operational nuclear power reactors?",
+      "fingerprint": "ff5cefcf32ed2b9e83d559b103ebc8b4f0d48e4ca3993a497ec691b416867b0c",
+      "source_url": "https://www.npcil.nic.in/content/operational-power-plants"
+    },
+    {
+      "challenge_no": 29,
+      "subject": "REASONING",
+      "question": "What is the next term in the series: 2, 12, 1112, 3112, ?",
+      "fingerprint": "2049e03b5a6bbda03e7d33b44ed92787227cc3ac9ac0293ba7e6cd5dfb538388",
+      "source_url": "https://en.wikipedia.org/wiki/Look-and-say_sequence"
+    },
+    {
+      "challenge_no": 29,
+      "subject": "ENGLISH",
+      "question": "If I ___ you, I would have accepted the offer.",
+      "fingerprint": "f44597600b00dc1023b9f3c6c46fe9d788e92c1bb3b26ffbe82763e23ea9bb07",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
     }
   ],
   "last_quiz": {
-    "challenge_no": 28,
+    "challenge_no": 29,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the comparative form of the adjective \"bad\" is used correctly.",
+    "question": "If I ___ you, I would have accepted the offer.",
     "options": {
-      "A": "This is the badder movie I've ever seen.",
-      "B": "She performed worse than anyone else in the competition.",
-      "C": "He is more bad than his brother.",
-      "D": "The situation is the worst it could be."
+      "A": "were",
+      "B": "was",
+      "C": "am",
+      "D": "be"
     },
-    "correct_option": "B",
-    "explanation": "The comparative of \"bad\" is \"worse\"; option B uses it correctly. Option A misuses \"badder\", C uses the incorrect construction \"more bad\", and D uses the superlative \"worst\", not the comparative.",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/comparatives"
+    "correct_option": "A",
+    "explanation": "The subjunctive mood is used for hypothetical situations; the correct form is \"If I were you...\"",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
   }
 }
