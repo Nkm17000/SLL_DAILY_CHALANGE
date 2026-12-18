@@ -1,5 +1,5 @@
 {
-  "challenge_no": 29,
+  "challenge_no": 30,
   "questions": [
     {
       "challenge_no": 1,
@@ -812,20 +812,48 @@
       "question": "If I ___ you, I would have accepted the offer.",
       "fingerprint": "f44597600b00dc1023b9f3c6c46fe9d788e92c1bb3b26ffbe82763e23ea9bb07",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    },
+    {
+      "challenge_no": 30,
+      "subject": "MATH",
+      "question": "How many distinct 7‑letter arrangements can be made from the letters of the word “BALLOON” such that the two L’s are not adjacent?",
+      "fingerprint": "16aadcc8ba93c9a68771aef51e5803d4b3a3e7d0a4ba4bbcafd3417f56e3a9a0",
+      "source_url": "https://en.wikipedia.org/wiki/Permutation"
+    },
+    {
+      "challenge_no": 30,
+      "subject": "GKGS",
+      "question": "According to the Ministry of Statistics and Programme Implementation (MOSPI) data for FY 2022‑23, which Indian state contributed the highest share to the country's manufacturing Gross Value Added (GVA)?",
+      "fingerprint": "0c378b8f71c7993e99d0ccc6cd7d3fcd09c11470141aaded6dd6e8a736c89e0f",
+      "source_url": "https://mospi.gov.in/publications/annual-economic-survey-2022-23"
+    },
+    {
+      "challenge_no": 30,
+      "subject": "REASONING",
+      "question": "What is the next number in the series: 4, 9, 19, 39, ?",
+      "fingerprint": "8712b4f0f673aeda3daef00240a1f7969fbba624592ea05991d8d51b1729bc08",
+      "source_url": "https://en.wikipedia.org/wiki/Recurrence_relation"
+    },
+    {
+      "challenge_no": 30,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the word “principle” is used correctly.",
+      "fingerprint": "6c88d872090a8fc0eccda20e7d7dae82b26c5874d80423705f51f047622893e4",
+      "source_url": "https://www.merriam-webster.com/dictionary/principle"
     }
   ],
   "last_quiz": {
-    "challenge_no": 29,
+    "challenge_no": 30,
     "subject": "ENGLISH",
-    "question": "If I ___ you, I would have accepted the offer.",
+    "question": "Select the sentence in which the word “principle” is used correctly.",
     "options": {
-      "A": "were",
-      "B": "was",
-      "C": "am",
-      "D": "be"
+      "A": "The principal of the school explained the new rule.",
+      "B": "Honesty is a principle I value highly.",
+      "C": "He paid the principal of the loan yesterday.",
+      "D": "The principal reason for the delay was traffic."
     },
-    "correct_option": "A",
-    "explanation": "The subjunctive mood is used for hypothetical situations; the correct form is \"If I were you...\"",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    "correct_option": "B",
+    "explanation": "“Principle” means a fundamental rule or belief; only option B uses it in that sense. The other options misuse “principle” for “principal.”",
+    "source_url": "https://www.merriam-webster.com/dictionary/principle"
   }
 }
