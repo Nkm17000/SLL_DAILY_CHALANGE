@@ -1,5 +1,5 @@
 {
-  "challenge_no": 30,
+  "challenge_no": 31,
   "questions": [
     {
       "challenge_no": 1,
@@ -840,20 +840,48 @@
       "question": "Select the sentence in which the word “principle” is used correctly.",
       "fingerprint": "6c88d872090a8fc0eccda20e7d7dae82b26c5874d80423705f51f047622893e4",
       "source_url": "https://www.merriam-webster.com/dictionary/principle"
+    },
+    {
+      "challenge_no": 31,
+      "subject": "MATH",
+      "question": "The sum of two positive integers is 20 and their product is 96. What is the absolute difference between the numbers?",
+      "fingerprint": "c46532e13c26de11bbd47f377d7b20c6e1fcf7b990dd52cfa2e0baaaa662febf",
+      "source_url": "https://www.khanacademy.org/math/algebra/x2f8bb11595b3:quadratics"
+    },
+    {
+      "challenge_no": 31,
+      "subject": "GKGS",
+      "question": "According to the Census of India 2011, which Union Territory recorded the highest literacy rate?",
+      "fingerprint": "fed64f94dab663d17e7c0e01265ca5384e0c1fe0460d7f805746c5a94cccc746",
+      "source_url": "https://censusindia.gov.in/2011-prov-results/UT.html"
+    },
+    {
+      "challenge_no": 31,
+      "subject": "REASONING",
+      "question": "In a code, each consonant is replaced by the next consonant in alphabetical order and each vowel is replaced by the previous vowel (A→U, E→A, I→E, O→I, U→O). Using this rule, what is the code for the word \"MANGO\"?",
+      "fingerprint": "e2391c80d425bb95adfd56882645c1a46d33df253ea1a45a6fa45c0d1bdd3e3a",
+      "source_url": "https://www.indiabix.com/aptitude-reasoning/coding-decoding/"
+    },
+    {
+      "challenge_no": 31,
+      "subject": "ENGLISH",
+      "question": "Choose the sentence that correctly uses the subjunctive mood.",
+      "fingerprint": "f34bf2d25ac5e2e03ebb18bc6a951f9db055ab8027f3f1cb37d17bd675b552d6",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
     }
   ],
   "last_quiz": {
-    "challenge_no": 30,
+    "challenge_no": 31,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the word “principle” is used correctly.",
+    "question": "Choose the sentence that correctly uses the subjunctive mood.",
     "options": {
-      "A": "The principal of the school explained the new rule.",
-      "B": "Honesty is a principle I value highly.",
-      "C": "He paid the principal of the loan yesterday.",
-      "D": "The principal reason for the delay was traffic."
+      "A": "If she was the manager, she would improve the process.",
+      "B": "If she were the manager, she would improve the process.",
+      "C": "If she is the manager, she would improve the process.",
+      "D": "If she will be the manager, she would improve the process."
     },
     "correct_option": "B",
-    "explanation": "“Principle” means a fundamental rule or belief; only option B uses it in that sense. The other options misuse “principle” for “principal.”",
-    "source_url": "https://www.merriam-webster.com/dictionary/principle"
+    "explanation": "The subjunctive mood for a hypothetical situation uses \"were\" after \"if\" for all persons; option B is correct.",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
   }
 }
