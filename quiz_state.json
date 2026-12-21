@@ -1,5 +1,5 @@
 {
-  "challenge_no": 31,
+  "challenge_no": 32,
   "questions": [
     {
       "challenge_no": 1,
@@ -868,20 +868,48 @@
       "question": "Choose the sentence that correctly uses the subjunctive mood.",
       "fingerprint": "f34bf2d25ac5e2e03ebb18bc6a951f9db055ab8027f3f1cb37d17bd675b552d6",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    },
+    {
+      "challenge_no": 32,
+      "subject": "MATH",
+      "question": "A tank can be filled by Pipe P in 9 hours and emptied by Pipe Q in 15 hours. After Pipe P works alone for 4 hours, both pipes are opened together. How many additional hours are required to fill the tank?",
+      "fingerprint": "8ecf7439e173749ab9383d2a6092df33e9cbf430456dacf5901ea2a5e4782797",
+      "source_url": "https://ncert.nic.in/textbook.php?ke=2_12"
+    },
+    {
+      "challenge_no": 32,
+      "subject": "GKGS",
+      "question": "According to the Economic Survey 2023‑24, which state contributed the largest share to India's services Gross Value Added (GVA) in FY 2023‑24?",
+      "fingerprint": "df69b7a9dff38f67c1d0a7713b416ed42903f0ffe95323523405f16f2b634ba4",
+      "source_url": "https://www.indiabudget.gov.in/economicsurvey/doc/2023-24/echap04.pdf"
+    },
+    {
+      "challenge_no": 32,
+      "subject": "REASONING",
+      "question": "In a code, each vowel is replaced by the next vowel in the order A→E→I→O→U→A, and each consonant is replaced by the preceding consonant in alphabetical order (B→A, C→B, etc.). Using this rule, what is the code for the word \"MANGO\"?",
+      "fingerprint": "0188822e5b4ea41ec022bf11ddbe88999ed3e685eceff62bb279987d30d043bb",
+      "source_url": "https://en.wikipedia.org/wiki/Letter_substitution_cipher"
+    },
+    {
+      "challenge_no": 32,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the verb tense is used correctly.",
+      "fingerprint": "41392d37f8282543ff1ebaf6538acbc72ee5cfddd3cc179e8d6c3d13aec48f3f",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/conditional-clauses"
     }
   ],
   "last_quiz": {
-    "challenge_no": 31,
+    "challenge_no": 32,
     "subject": "ENGLISH",
-    "question": "Choose the sentence that correctly uses the subjunctive mood.",
+    "question": "Select the sentence in which the verb tense is used correctly.",
     "options": {
-      "A": "If she was the manager, she would improve the process.",
-      "B": "If she were the manager, she would improve the process.",
-      "C": "If she is the manager, she would improve the process.",
-      "D": "If she will be the manager, she would improve the process."
+      "A": "If she will finish the report, she can submit it tomorrow.",
+      "B": "Had I known about the meeting, I would have attended.",
+      "C": "She is used to go jogging every morning.",
+      "D": "By the time we arrived, the train has already left."
     },
     "correct_option": "B",
-    "explanation": "The subjunctive mood for a hypothetical situation uses \"were\" after \"if\" for all persons; option B is correct.",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    "explanation": "Option B correctly uses the past perfect in a third‑conditional clause (Had I known … I would have attended). The other sentences contain tense errors.",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/conditional-clauses"
   }
 }
