@@ -1,5 +1,5 @@
 {
-  "challenge_no": 32,
+  "challenge_no": 33,
   "questions": [
     {
       "challenge_no": 1,
@@ -896,20 +896,48 @@
       "question": "Select the sentence in which the verb tense is used correctly.",
       "fingerprint": "41392d37f8282543ff1ebaf6538acbc72ee5cfddd3cc179e8d6c3d13aec48f3f",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/conditional-clauses"
+    },
+    {
+      "challenge_no": 33,
+      "subject": "MATH",
+      "question": "A man can finish a work in 10 days and his assistant can finish the same work in 15 days. They work together for 4 days, after which the man leaves. In how many more days will the assistant complete the remaining work?",
+      "fingerprint": "ca1a125052cd3d3d37f113b355dc5d0696a658b3c5cdbe61dff09300ef4b7e14",
+      "source_url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratio-prop-topic/cc-6th-work-rate/v/work-rate-word-problems"
+    },
+    {
+      "challenge_no": 33,
+      "subject": "GKGS",
+      "question": "According to the Ministry of Statistics and Programme Implementation (MOSPI), which Indian state contributed the highest share to the country's services sector Gross Value Added (GVA) in FY 2022‑23?",
+      "fingerprint": "4dacfad6e92d203578bae37657a35941f55082e01aaba7f9a073f08ca2d2c323",
+      "source_url": "https://mospi.gov.in"
+    },
+    {
+      "challenge_no": 33,
+      "subject": "REASONING",
+      "question": "In a code, each letter is shifted three positions forward in the alphabet and then the resulting string is reversed. Using this rule, how is the word \"LEVEL\" coded?",
+      "fingerprint": "843818dd7b6fb8a04ce010666123c00a01e0bbc0dc4cc22cf9349a2f8efa80b6",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 33,
+      "subject": "ENGLISH",
+      "question": "Select the sentence that uses the comparative form of the adjective \"bad\" correctly.",
+      "fingerprint": "55b26b50ea585973a8fe3432f10ebf2f943cf33288d7ac38d6df1707c72d1efd",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
     }
   ],
   "last_quiz": {
-    "challenge_no": 32,
+    "challenge_no": 33,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the verb tense is used correctly.",
+    "question": "Select the sentence that uses the comparative form of the adjective \"bad\" correctly.",
     "options": {
-      "A": "If she will finish the report, she can submit it tomorrow.",
-      "B": "Had I known about the meeting, I would have attended.",
-      "C": "She is used to go jogging every morning.",
-      "D": "By the time we arrived, the train has already left."
+      "A": "This exam is more bad than the previous one.",
+      "B": "The weather today is worse than yesterday.",
+      "C": "She performed badly than him in the race.",
+      "D": "His attitude is more worse now."
     },
     "correct_option": "B",
-    "explanation": "Option B correctly uses the past perfect in a third‑conditional clause (Had I known … I would have attended). The other sentences contain tense errors.",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/conditional-clauses"
+    "explanation": "The comparative of \"bad\" is \"worse\". Option B correctly uses \"worse\" to compare two instances of weather.",
+    "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
   }
 }
