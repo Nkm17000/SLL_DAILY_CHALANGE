@@ -1,5 +1,5 @@
 {
-  "challenge_no": 33,
+  "challenge_no": 34,
   "questions": [
     {
       "challenge_no": 1,
@@ -924,20 +924,48 @@
       "question": "Select the sentence that uses the comparative form of the adjective \"bad\" correctly.",
       "fingerprint": "55b26b50ea585973a8fe3432f10ebf2f943cf33288d7ac38d6df1707c72d1efd",
       "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
+    },
+    {
+      "challenge_no": 34,
+      "subject": "MATH",
+      "question": "A machine produces 120 widgets in 8 hours. Two identical machines together produce 360 widgets. How many hours will three such machines take to produce 720 widgets?",
+      "fingerprint": "acfdd1fdcbe6a0a48c288cba2976a1021e240985f75179ee7b212d027643ca77",
+      "source_url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/cc-6th-work-problems/v/work-rate-problems"
+    },
+    {
+      "challenge_no": 34,
+      "subject": "GKGS",
+      "question": "Which Indian city is the headquarters of ISRO's Telemetry, Tracking and Command Network (ISTRAC)?",
+      "fingerprint": "93349491adb66821ba6d735294948751cc7d9a37b688e35d4bbb47b999fb302a",
+      "source_url": "https://www.isro.gov.in/istrac"
+    },
+    {
+      "challenge_no": 34,
+      "subject": "REASONING",
+      "question": "Find the next number in the series: 7, 10, 16, 25, 37, ?",
+      "fingerprint": "102a84199d13f4d25da69ca6504f8e1b5ebbce1f5e599b33c4d699a8b8282625",
+      "source_url": "https://www.indiabix.com/aptitude/number-series/"
+    },
+    {
+      "challenge_no": 34,
+      "subject": "ENGLISH",
+      "question": "Select the sentence in which the word “unique” is used correctly.",
+      "fingerprint": "f9f487903fa096e0822303a3487c3edcab2f5b28300959e7834ceac6ca102c2b",
+      "source_url": "https://www.merriam-webster.com/words-at-play/unique-grammar"
     }
   ],
   "last_quiz": {
-    "challenge_no": 33,
+    "challenge_no": 34,
     "subject": "ENGLISH",
-    "question": "Select the sentence that uses the comparative form of the adjective \"bad\" correctly.",
+    "question": "Select the sentence in which the word “unique” is used correctly.",
     "options": {
-      "A": "This exam is more bad than the previous one.",
-      "B": "The weather today is worse than yesterday.",
-      "C": "She performed badly than him in the race.",
-      "D": "His attitude is more worse now."
+      "A": "She is the most unique artist in the gallery.",
+      "B": "Each of the paintings is unique in its style.",
+      "C": "There are many uniques among the collection.",
+      "D": "The unique of the sculpture is its height."
     },
     "correct_option": "B",
-    "explanation": "The comparative of \"bad\" is \"worse\". Option B correctly uses \"worse\" to compare two instances of weather.",
-    "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
+    "explanation": "“Unique” is an absolute adjective; it should not be modified by “most” or used in plural form. Option B correctly states that each painting is unique.",
+    "source_url": "https://www.merriam-webster.com/words-at-play/unique-grammar"
   }
 }
