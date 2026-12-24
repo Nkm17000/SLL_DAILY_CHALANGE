@@ -1,5 +1,5 @@
 {
-  "challenge_no": 34,
+  "challenge_no": 35,
   "questions": [
     {
       "challenge_no": 1,
@@ -952,20 +952,48 @@
       "question": "Select the sentence in which the word “unique” is used correctly.",
       "fingerprint": "f9f487903fa096e0822303a3487c3edcab2f5b28300959e7834ceac6ca102c2b",
       "source_url": "https://www.merriam-webster.com/words-at-play/unique-grammar"
+    },
+    {
+      "challenge_no": 35,
+      "subject": "MATH",
+      "question": "The product of two positive integers is 45 and their sum is 14. What is the larger integer?",
+      "fingerprint": "79204978c6fb6e2377a5e4d39ef5fba3768642fe8b705a8a7079998d1c3fde13",
+      "source_url": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics"
+    },
+    {
+      "challenge_no": 35,
+      "subject": "GKGS",
+      "question": "According to the Economic Survey 2023‑24, which sector contributed the highest share to India's GDP growth in FY 2023‑24?",
+      "fingerprint": "d7a636e09168319939e081342501f726732ddc21377d372149d32cac4fb91d1e",
+      "source_url": "https://www.indiabudget.gov.in/economicsurvey/"
+    },
+    {
+      "challenge_no": 35,
+      "subject": "REASONING",
+      "question": "In a code each consonant is replaced by the next consonant in alphabetical order and each vowel is replaced by the previous vowel (A→U, E→A, I→E, O→I, U→O). Using this rule, what is the code for the word \"CAMP\"?",
+      "fingerprint": "4892ea3a262808e2f266dc4cf9fa50b8fee0b978c96fed144f19dead0118e435",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 35,
+      "subject": "ENGLISH",
+      "question": "Choose the sentence in which the subjunctive mood is used correctly.",
+      "fingerprint": "eddebf4bf2003140ea544817fdb639a7cec8e96347d4f80ee154702303b29b7b",
+      "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
     }
   ],
   "last_quiz": {
-    "challenge_no": 34,
+    "challenge_no": 35,
     "subject": "ENGLISH",
-    "question": "Select the sentence in which the word “unique” is used correctly.",
+    "question": "Choose the sentence in which the subjunctive mood is used correctly.",
     "options": {
-      "A": "She is the most unique artist in the gallery.",
-      "B": "Each of the paintings is unique in its style.",
-      "C": "There are many uniques among the collection.",
-      "D": "The unique of the sculpture is its height."
+      "A": "If she was the manager, she would improve the process.",
+      "B": "It is essential that each participant arrive on time.",
+      "C": "I wish I was there yesterday.",
+      "D": "He suggested that we should go early."
     },
     "correct_option": "B",
-    "explanation": "“Unique” is an absolute adjective; it should not be modified by “most” or used in plural form. Option B correctly states that each painting is unique.",
-    "source_url": "https://www.merriam-webster.com/words-at-play/unique-grammar"
+    "explanation": "The subjunctive form 'arrive' follows the expression of necessity 'It is essential that', making sentence B correct.",
+    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
   }
 }
