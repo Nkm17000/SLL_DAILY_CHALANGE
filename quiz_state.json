@@ -1,5 +1,5 @@
 {
-  "challenge_no": 35,
+  "challenge_no": 36,
   "questions": [
     {
       "challenge_no": 1,
@@ -980,20 +980,48 @@
       "question": "Choose the sentence in which the subjunctive mood is used correctly.",
       "fingerprint": "eddebf4bf2003140ea544817fdb639a7cec8e96347d4f80ee154702303b29b7b",
       "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    },
+    {
+      "challenge_no": 36,
+      "subject": "MATH",
+      "question": "Pipe X can fill a tank in 10 hours and Pipe Y can empty it in 15 hours. Both are opened together for 4 hours, after which Pipe Y is closed. How many additional hours will Pipe X need to fill the tank completely?",
+      "fingerprint": "d58df96c7bd07a099b0fbb99c42394f7c707af596528046a31c477c76e9bdbee",
+      "source_url": "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop/cc-6th-work/v/work-problems"
+    },
+    {
+      "challenge_no": 36,
+      "subject": "GKGS",
+      "question": "According to the Ministry of Civil Aviation’s 2023 data, which Indian state has the highest number of operational civil airports?",
+      "fingerprint": "865ae508483ab889abef410bf34c66095e4f1a834e6ce2642163226d1a14660b",
+      "source_url": "https://www.civilaviation.gov.in/en/about-us/airports"
+    },
+    {
+      "challenge_no": 36,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted forward by two positions in the alphabet (A→C, Z→B) and then the resulting string is reversed. Using this rule, the word \"QUIZ\" is coded as:",
+      "fingerprint": "66f773ae1412523dbb9ecdb66d4b337113bead05e4fc49654f80c4fc1e08c8d8",
+      "source_url": "https://www.indiabix.com/aptitude/coding-decoding/"
+    },
+    {
+      "challenge_no": 36,
+      "subject": "ENGLISH",
+      "question": "Choose the sentence in which the comparative form of the adjective “bad” is used correctly.",
+      "fingerprint": "4c79fe66ae7af5e177324cc13e2154f12aaf77221ab60b5f7b146200f26c629b",
+      "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
     }
   ],
   "last_quiz": {
-    "challenge_no": 35,
+    "challenge_no": 36,
     "subject": "ENGLISH",
-    "question": "Choose the sentence in which the subjunctive mood is used correctly.",
+    "question": "Choose the sentence in which the comparative form of the adjective “bad” is used correctly.",
     "options": {
-      "A": "If she was the manager, she would improve the process.",
-      "B": "It is essential that each participant arrive on time.",
-      "C": "I wish I was there yesterday.",
-      "D": "He suggested that we should go early."
+      "A": "She performed bader than last year.",
+      "B": "His behavior is worse than before.",
+      "C": "The situation is more bad now.",
+      "D": "That was the worstest decision."
     },
     "correct_option": "B",
-    "explanation": "The subjunctive form 'arrive' follows the expression of necessity 'It is essential that', making sentence B correct.",
-    "source_url": "https://dictionary.cambridge.org/grammar/british-grammar/subjunctive"
+    "explanation": "The correct comparative of “bad” is “worse”. Option B uses it properly; the others are incorrect forms.",
+    "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
   }
 }
