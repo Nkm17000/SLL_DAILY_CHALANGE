@@ -1,5 +1,5 @@
 {
-  "challenge_no": 36,
+  "challenge_no": 37,
   "questions": [
     {
       "challenge_no": 1,
@@ -1008,20 +1008,48 @@
       "question": "Choose the sentence in which the comparative form of the adjective “bad” is used correctly.",
       "fingerprint": "4c79fe66ae7af5e177324cc13e2154f12aaf77221ab60b5f7b146200f26c629b",
       "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
+    },
+    {
+      "challenge_no": 37,
+      "subject": "MATH",
+      "question": "A car travels a certain distance in 5 hours at a constant speed. If it had traveled 10 km/h faster, it would have taken 1 hour less. What is the original speed of the car (km/h)?",
+      "fingerprint": "9aa9615543af22e21b9fd1c18c7ce9de9883e9949220ac02b9b6e39ea90c7586",
+      "source_url": "https://www.khanacademy.org/math/algebra/linear-equations"
+    },
+    {
+      "challenge_no": 37,
+      "subject": "GKGS",
+      "question": "The National Digital Health Mission (NDHM) was officially launched by the Government of India in which year?",
+      "fingerprint": "be78ede7e536070b92ee1d4c7ec31db0b4d314e487a71174d9fda5ebe94651e2",
+      "source_url": "https://www.mohfw.gov.in/national-digital-health-mission"
+    },
+    {
+      "challenge_no": 37,
+      "subject": "REASONING",
+      "question": "In a coding scheme each letter is shifted forward by 4 positions in the alphabet (A→E, Z→D) and then the resulting string is reversed. Using this rule, how is the word \"MATH\" coded?",
+      "fingerprint": "4620bb87a38b5f7b85dd4bca767e8ebb2f6ddcdb0e6c54d2057dd75025f4cfa4",
+      "source_url": "https://en.wikipedia.org/wiki/Substitution_cipher"
+    },
+    {
+      "challenge_no": 37,
+      "subject": "ENGLISH",
+      "question": "Choose the sentence that uses the comparative form of the adjective \"bad\" correctly.",
+      "fingerprint": "82e9e09253d7bc66ac4492a9a21cc0eae48a87029c4f2458ab7541797b687316",
+      "source_url": "https://www.merriam-webster.com/dictionary/worse"
     }
   ],
   "last_quiz": {
-    "challenge_no": 36,
+    "challenge_no": 37,
     "subject": "ENGLISH",
-    "question": "Choose the sentence in which the comparative form of the adjective “bad” is used correctly.",
+    "question": "Choose the sentence that uses the comparative form of the adjective \"bad\" correctly.",
     "options": {
-      "A": "She performed bader than last year.",
-      "B": "His behavior is worse than before.",
-      "C": "The situation is more bad now.",
-      "D": "That was the worstest decision."
+      "A": "This is the badder of the two options.",
+      "B": "Her performance was worse than yesterday's.",
+      "C": "He feels more bad after the news.",
+      "D": "That was the most bad mistake ever."
     },
     "correct_option": "B",
-    "explanation": "The correct comparative of “bad” is “worse”. Option B uses it properly; the others are incorrect forms.",
-    "source_url": "https://dictionary.cambridge.org/dictionary/english/bad"
+    "explanation": "The irregular comparative of \"bad\" is \"worse\". Option B uses it correctly; the others misuse the comparative.",
+    "source_url": "https://www.merriam-webster.com/dictionary/worse"
   }
 }
