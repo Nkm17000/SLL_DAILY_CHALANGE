@@ -1,5 +1,5 @@
 {
-  "challenge_no": 37,
+  "challenge_no": 38,
   "questions": [
     {
       "challenge_no": 1,
@@ -1036,20 +1036,48 @@
       "question": "Choose the sentence that uses the comparative form of the adjective \"bad\" correctly.",
       "fingerprint": "82e9e09253d7bc66ac4492a9a21cc0eae48a87029c4f2458ab7541797b687316",
       "source_url": "https://www.merriam-webster.com/dictionary/worse"
+    },
+    {
+      "challenge_no": 38,
+      "subject": "MATH",
+      "question": "The sum of three numbers is 84. The second number is twice the first, and the third number exceeds the first by 12. What is the first number?",
+      "fingerprint": "f22a19d0fe614feb425930e38a808c748233f473c08294b09d08bf308c8706b5",
+      "source_url": "https://en.wikipedia.org/wiki/Linear_equation"
+    },
+    {
+      "challenge_no": 38,
+      "subject": "GKGS",
+      "question": "From which launch site does the Indian Space Research Organisation (ISRO) conduct most of its satellite launches?",
+      "fingerprint": "ca274087c51d0b716cfb7827eba299037564eed03c1abc147993c12801f83e61",
+      "source_url": "https://www.isro.gov.in/launch-vehicles/satish-dhawan-space-centre"
+    },
+    {
+      "challenge_no": 38,
+      "subject": "REASONING",
+      "question": "What is the next term in the series: 1, 11, 21, 1211, 111221, ?",
+      "fingerprint": "df4a04ee1b22c79c6d8258010c343b4a7fcf6a2f098a3b9fdbd9ce90854a8f2a",
+      "source_url": "https://en.wikipedia.org/wiki/Look-and-say_sequence"
+    },
+    {
+      "challenge_no": 38,
+      "subject": "ENGLISH",
+      "question": "Choose the sentence that uses correct subject‑verb agreement:\nA) Neither the manager nor the employees was aware of the new policy.\nB) Neither the manager nor the employees were aware of the new policy.\nC) Neither the manager nor the employees is aware of the new policy.\nD) Neither the manager nor the employees are aware of the new policy.",
+      "fingerprint": "a92ecb33cbcef99fb8d0fd141a60c62a390262f8165070501ba1ab09dc8ef471",
+      "source_url": "https://www.grammarly.com/blog/subject-verb-agreement/"
     }
   ],
   "last_quiz": {
-    "challenge_no": 37,
+    "challenge_no": 38,
     "subject": "ENGLISH",
-    "question": "Choose the sentence that uses the comparative form of the adjective \"bad\" correctly.",
+    "question": "Choose the sentence that uses correct subject‑verb agreement:\nA) Neither the manager nor the employees was aware of the new policy.\nB) Neither the manager nor the employees were aware of the new policy.\nC) Neither the manager nor the employees is aware of the new policy.\nD) Neither the manager nor the employees are aware of the new policy.",
     "options": {
-      "A": "This is the badder of the two options.",
-      "B": "Her performance was worse than yesterday's.",
-      "C": "He feels more bad after the news.",
-      "D": "That was the most bad mistake ever."
+      "A": "Neither the manager nor the employees was aware of the new policy.",
+      "B": "Neither the manager nor the employees were aware of the new policy.",
+      "C": "Neither the manager nor the employees is aware of the new policy.",
+      "D": "Neither the manager nor the employees are aware of the new policy."
     },
     "correct_option": "B",
-    "explanation": "The irregular comparative of \"bad\" is \"worse\". Option B uses it correctly; the others misuse the comparative.",
-    "source_url": "https://www.merriam-webster.com/dictionary/worse"
+    "explanation": "With ‘neither…nor’, the verb agrees with the noun closest to it; ‘employees’ is plural, so the verb should be plural ‘were’.",
+    "source_url": "https://www.grammarly.com/blog/subject-verb-agreement/"
   }
 }
