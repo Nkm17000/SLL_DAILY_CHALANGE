@@ -1,5 +1,5 @@
 {
-  "challenge_no": 38,
+  "challenge_no": 39,
   "questions": [
     {
       "challenge_no": 1,
@@ -1064,20 +1064,48 @@
       "question": "Choose the sentence that uses correct subject‑verb agreement:\nA) Neither the manager nor the employees was aware of the new policy.\nB) Neither the manager nor the employees were aware of the new policy.\nC) Neither the manager nor the employees is aware of the new policy.\nD) Neither the manager nor the employees are aware of the new policy.",
       "fingerprint": "a92ecb33cbcef99fb8d0fd141a60c62a390262f8165070501ba1ab09dc8ef471",
       "source_url": "https://www.grammarly.com/blog/subject-verb-agreement/"
+    },
+    {
+      "challenge_no": 39,
+      "subject": "MATH",
+      "question": "A sum of money is to be divided among A, B and C in the ratio of the squares of their ages. Their ages are 12, 15 and 18 years respectively. If C receives Rs 3240, what is the total amount?",
+      "fingerprint": "c2b273abdfe43ceedcf130d36a3269fa4bdee22e68da59ca5326bcb090fca869",
+      "source_url": "https://www.indiabix.com/aptitude/ratio-and-proportion/"
+    },
+    {
+      "challenge_no": 39,
+      "subject": "GKGS",
+      "question": "As of 2023, which Indian state has the highest installed hydro‑electric power capacity?",
+      "fingerprint": "b0785f0a95803532be4a6abb901d76c64e4af98dd6e90217c0a2082c9463b560",
+      "source_url": "https://cea.nic.in/wp-content/uploads/2023/09/State-Wise-Installed-Capacity-2022.pdf"
+    },
+    {
+      "challenge_no": 39,
+      "subject": "REASONING",
+      "question": "In a code each letter is replaced by the preceding letter in the alphabet (A→Z, B→A, …) and the resulting string is written in uppercase. Using this rule, how is the word \"APPLE\" coded?",
+      "fingerprint": "c89efde67c43b4f99027202bc793283d5517c678d8b68f3cb097db59808dd81f",
+      "source_url": "https://en.wikipedia.org/wiki/Substitution_cipher"
+    },
+    {
+      "challenge_no": 39,
+      "subject": "ENGLISH",
+      "question": "Select the sentence that uses \"fewer\" correctly.",
+      "fingerprint": "dfdea6823f4fd82d20b109f750972da00327ec8f365fc267ddcdc0d5215ebf03",
+      "source_url": "https://www.grammarly.com/blog/fewer-vs-less/"
     }
   ],
   "last_quiz": {
-    "challenge_no": 38,
+    "challenge_no": 39,
     "subject": "ENGLISH",
-    "question": "Choose the sentence that uses correct subject‑verb agreement:\nA) Neither the manager nor the employees was aware of the new policy.\nB) Neither the manager nor the employees were aware of the new policy.\nC) Neither the manager nor the employees is aware of the new policy.\nD) Neither the manager nor the employees are aware of the new policy.",
+    "question": "Select the sentence that uses \"fewer\" correctly.",
     "options": {
-      "A": "Neither the manager nor the employees was aware of the new policy.",
-      "B": "Neither the manager nor the employees were aware of the new policy.",
-      "C": "Neither the manager nor the employees is aware of the new policy.",
-      "D": "Neither the manager nor the employees are aware of the new policy."
+      "A": "There are fewer people in the room than expected.",
+      "B": "There are less cars on the road today.",
+      "C": "She has fewer water than before.",
+      "D": "He ate fewer rice."
     },
-    "correct_option": "B",
-    "explanation": "With ‘neither…nor’, the verb agrees with the noun closest to it; ‘employees’ is plural, so the verb should be plural ‘were’.",
-    "source_url": "https://www.grammarly.com/blog/subject-verb-agreement/"
+    "correct_option": "A",
+    "explanation": "\"Fewer\" is used with countable nouns; \"people\" is countable, making sentence A correct.",
+    "source_url": "https://www.grammarly.com/blog/fewer-vs-less/"
   }
 }
